@@ -5,313 +5,36 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Marco Zanovello — Applied AI &amp; ICT Engineering</title>
-<meta content="MSc ICT Engineering student at the University of Padova. Machine learning, computer vision and data science projects. Seeking a curricular thesis internship." data-meta-i18n="description" name="description"/>
-<meta content="Marco Zanovello — ICT Engineering Portfolio" property="og:title"/>
-<meta content="Applied AI, Machine Learning, Computer Vision and Data Science." property="og:description"/>
+<meta content="ICT Engineering MSc candidate at the University of Padova. Academic projects in machine learning, computer vision and data science. Available for full-time employment." data-i18n-content="seo.description" name="description"/>
+<meta content="Marco Zanovello — ICT Engineering Portfolio" data-i18n-content="seo.og_title" property="og:title"/>
+<meta content="Applied AI, Machine Learning, Computer Vision and Data Science." data-i18n-content="seo.og_description" property="og:description"/>
 <meta content="https://marcozanovello.github.io" property="og:url"/>
 <meta content="website" property="og:type"/>
 <link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;rect width='100' height='100' rx='24' fill='%232563eb'/&gt;&lt;text x='50' y='66' font-family='sans-serif' font-size='48' font-weight='bold' fill='white' text-anchor='middle'&gt;M&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --bg: #f8fafc;
-    --surface: #ffffff;
-    --text: #0f172a;
-    --muted: #475569;
-    --border: #e2e8f0;
-    
-    /* Primary Accent */
-    --primary: #2563eb;
-    --primary-hover: #1d4ed8;
-    --primary-light: #eff6ff;
-    --primary-border: #bfdbfe;
-
-    /* 5 Distinct & High-Contrast Technical Palettes */
-    --blue-bg: #eff6ff;     --blue-text: #1d4ed8;     --blue-border: #bfdbfe;     --blue-bar: #2563eb;
-    --amber-bg: #fffbeb;    --amber-text: #b45309;    --amber-border: #fde68a;    --amber-bar: #d97706;
-    --teal-bg: #f0fdfa;     --teal-text: #0f766e;     --teal-border: #99f6e4;     --teal-bar: #0d9488;
-    --coral-bg: #fff1f2;    --coral-text: #be123c;    --coral-border: #fecdd3;    --coral-bar: #e11d48;
-    --purple-bg: #faf5ff;   --purple-text: #6d28d9;   --purple-border: #e9d5ff;   --purple-bar: #7c3aed;
-
-    --round: 'Manrope', system-ui, sans-serif;
-    --sans: 'Inter', system-ui, sans-serif;
-    --r: 16px;
-    --r-sm: 8px;
-    --max-w: 1120px;
-  }
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-  body { background: var(--bg); font-family: var(--sans); color: var(--text); overflow-x: hidden; display: flex; flex-direction: column; min-height: 100vh; }
-
-  /* Navigation */
-  nav { position: sticky; top: 0; z-index: 10; background: rgba(248,250,252,0.88); backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border); }
-  .nav-inner { max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between;
-    padding: 0.9rem 2.5rem; flex-wrap: wrap; gap: 12px; }
-  .nav-name { font-family: var(--round); font-size: 17px; font-weight: 800; color: var(--text); display: flex; align-items: center; gap: 10px; cursor: pointer; text-decoration: none; letter-spacing: -0.02em; }
-  .nav-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--primary); display: inline-block; flex-shrink: 0; }
-  .nav-links { display: flex; gap: 4px; background: var(--surface); padding: 4px; border-radius: 12px;
-    border: 1px solid var(--border); max-width: 100%; overflow-x: auto; }
-  .nav-links a { font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; padding: 7px 16px;
-    border-radius: var(--r-sm); transition: all 0.2s; cursor: pointer; white-space: nowrap; }
-  .nav-links a:hover { color: var(--text); }
-  .nav-links a.active { background: var(--text); color: white; }
-
-  /* Pages Container */
-  .page { display: none; flex: 1; max-width: var(--max-w); width: 100%; margin: 0 auto; animation: fadeIn 0.2s ease; }
-  .page.active { display: block; }
-  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-
-  /* Hero Section */
-  .hero-wrapper { padding: 4rem 2.5rem 2.5rem; display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 3rem; align-items: center; }
-  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--primary-light); color: var(--blue-text);
-    padding: 6px 12px; border-radius: var(--r-sm); font-size: 12px; font-weight: 600; margin-bottom: 1.5rem; border: 1px solid var(--primary-border); }
-  .hero-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); }
-  .hero-name { font-family: var(--round); font-size: clamp(32px, 5vw, 52px); font-weight: 800; line-height: 1.12;
-    color: var(--text); margin-bottom: 1.25rem; letter-spacing: -0.03em; word-wrap: break-word; }
-  .hero-name .highlight { color: var(--primary); }
-  .hero-desc { font-size: 16px; line-height: 1.7; color: var(--muted); max-width: 560px; margin-bottom: 2.25rem; font-weight: 400; }
-  .hero-links { display: flex; gap: 10px; flex-wrap: wrap; }
-  
-  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 11px 20px; border-radius: 10px; font-size: 13.5px;
-    font-family: var(--sans); font-weight: 600; cursor: pointer; text-decoration: none; transition: all 0.2s; }
-  .btn-primary { background: var(--primary); color: #fff; border: 1px solid var(--primary); box-shadow: 0 2px 8px rgba(37,99,235,0.2); }
-  .btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); transform: translateY(-1px); }
-  .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
-  .btn-secondary:hover { border-color: #94a3b8; background: #f8fafc; transform: translateY(-1px); }
-
-  /* Hero Right Card with Small Profile Photo */
-  .hero-card { background: var(--surface); border-radius: var(--r); padding: 1.75rem;
-    border: 1px solid var(--border); box-shadow: 0 4px 20px rgba(15,23,42,0.03); display: flex; flex-direction: column; gap: 1.25rem; }
-  .hero-card-profile { display: flex; align-items: center; gap: 14px; border-bottom: 1px solid var(--border); padding-bottom: 1.1rem; }
-  .avatar-wrap { width: 54px; height: 54px; border-radius: 50%; flex-shrink: 0; position: relative; overflow: hidden;
-    border: 2px solid var(--primary-border); background: var(--primary-light); display: flex; align-items: center; justify-content: center; }
-  .avatar-img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .avatar-fallback { font-family: var(--round); font-size: 18px; font-weight: 800; color: var(--blue-text); display: none; }
-  .profile-meta { display: flex; flex-direction: column; gap: 2px; }
-  .profile-meta-name { font-family: var(--round); font-size: 15px; font-weight: 800; color: var(--text); }
-  .profile-meta-role { font-size: 12.5px; color: var(--muted); font-weight: 500; }
-  .profile-meta-loc { font-size: 11.5px; color: var(--primary); font-weight: 600; margin-top: 1px; }
-
-  .glance-list { display: flex; flex-direction: column; gap: 1rem; }
-  .glance-item { display: flex; align-items: flex-start; gap: 12px; }
-  .glance-dot { width: 7px; height: 7px; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
-  .glance-content { display: flex; flex-direction: column; gap: 2px; }
-  .glance-meta { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-  .glance-label { font-size: 13.5px; font-weight: 700; color: var(--text); }
-  .glance-sub { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
-
-  /* Skills Strip */
-  .skills-strip { padding: 1.5rem 2.5rem 4rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
-  .skill-pill { background: var(--surface); border-radius: var(--r); padding: 1.35rem 1.5rem;
-    border: 1px solid var(--border); box-shadow: 0 2px 10px rgba(15,23,42,0.02); transition: transform 0.2s; }
-  .skill-pill:hover { transform: translateY(-2px); }
-  .skill-pill-title { font-family: var(--round); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
-    display: inline-block; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
-  .skill-pill-text { font-size: 13px; color: var(--muted); line-height: 1.55; font-weight: 500; }
-
-  /* Page Headers */
-  .page-header { padding: 3.5rem 2.5rem 1rem; }
-  .page-title { font-family: var(--round); font-size: clamp(28px, 5vw, 36px); font-weight: 800; letter-spacing: -0.02em; }
-  .page-subtitle { font-size: 15px; color: var(--muted); margin-top: 6px; font-weight: 400; }
-
-  /* Projects Grid */
-  .projects-grid { padding: 1.75rem 2.5rem 4rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.5rem; }
-  .project-card { background: var(--surface); border-radius: var(--r); padding: 1.75rem; cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; text-decoration: none; color: inherit;
-    display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--border);
-    box-shadow: 0 2px 10px rgba(15,23,42,0.02); min-width: 0; position: relative; overflow: hidden; }
-  .project-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; opacity: 0.85; transition: opacity 0.2s, height 0.2s; }
-  .project-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(15,23,42,0.07); border-color: #cbd5e1; }
-  .project-card:hover::before { opacity: 1; height: 5px; }
-  
-  .project-card.accent-blue::before { background: var(--blue-bar); }
-  .project-card.accent-amber::before { background: var(--amber-bar); }
-  .project-card.accent-teal::before { background: var(--teal-bar); }
-  .project-card.accent-coral::before { background: var(--coral-bar); }
-  .project-card.accent-purple::before { background: var(--purple-bar); }
-
-  .project-category { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-  .project-title { font-family: var(--round); font-size: 18px; font-weight: 700; line-height: 1.3; color: var(--text); letter-spacing: -0.01em; }
-
-  /* Distinct Color Themes */
-  .theme-blue { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
-  .theme-amber { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
-  .theme-teal { background: var(--teal-bg); color: var(--teal-text); border: 1px solid var(--teal-border); }
-  .theme-coral { background: var(--coral-bg); color: var(--coral-text); border: 1px solid var(--coral-border); }
-  .theme-purple { background: var(--purple-bg); color: var(--purple-text); border: 1px solid var(--purple-border); }
-
-  .text-blue { color: var(--blue-text); }
-  .text-amber { color: var(--amber-text); }
-  .text-teal { color: var(--teal-text); }
-  .text-coral { color: var(--coral-text); }
-  .text-purple { color: var(--purple-text); }
-
-  .project-desc { font-size: 14px; line-height: 1.65; color: var(--muted); flex: 1; font-weight: 400; margin-top: 2px; }
-  .project-desc strong { color: var(--text); font-weight: 600; }
-  .project-meta { display: flex; align-items: center; justify-content: space-between; padding-top: 14px; border-top: 1px solid var(--border);
-    margin-top: 8px; flex-wrap: wrap; gap: 10px; }
-  .project-tags { display: flex; gap: 6px; flex-wrap: wrap; }
-  .project-tag { padding: 3px 9px; border-radius: 6px; font-size: 11px; font-weight: 600; }
-  .project-link-hint { font-size: 12px; font-weight: 600; color: var(--text); display: inline-flex; align-items: center; gap: 4px; transition: color 0.2s, transform 0.2s; }
-  .project-card:hover .project-link-hint { color: var(--primary); transform: translateX(2px); }
-
-  /* About Section */
-  .about-layout { padding: 1.75rem 2.5rem 4rem; display: grid; grid-template-columns: 1fr 330px; gap: 2.5rem; }
-  .about-card { background: var(--surface); border-radius: var(--r); padding: 1.75rem; margin-bottom: 1.5rem;
-    border: 1px solid var(--border); box-shadow: 0 2px 10px rgba(15,23,42,0.02); }
-  .about-card:last-child { margin-bottom: 0; }
-  .about-card-label { font-family: var(--round); font-size: 11px; font-weight: 700; color: var(--primary); margin-bottom: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; }
-  .about-text { font-size: 14.5px; line-height: 1.75; color: var(--muted); font-weight: 400; }
-  .about-text strong { color: var(--text); font-weight: 600; }
-
-  .sidebar-block { background: var(--surface); border-radius: var(--r); padding: 1.5rem; margin-bottom: 1.25rem;
-    border: 1px solid var(--border); box-shadow: 0 2px 10px rgba(15,23,42,0.02); }
-  .sidebar-block:last-child { margin-bottom: 0; }
-  .sidebar-label { font-family: var(--round); font-size: 11px; font-weight: 700; color: var(--primary); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
-  .sidebar-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--text); padding: 6px 0; font-weight: 600; }
-  .sidebar-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); margin-top: 6px; flex-shrink: 0; }
-  .sidebar-sub { color: var(--muted); font-size: 11.5px; font-weight: 400; display: block; margin-top: 2px; }
-
-  .coursework-group { margin-bottom: 14px; }
-  .coursework-group:last-child { margin-bottom: 0; }
-  .coursework-group-label { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
-  .coursework-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .coursework-tag { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 6px; }
-
-  /* Contact Section */
-  .contact-layout { padding: 1.75rem 2.5rem 4rem; max-width: 640px; }
-  .contact-intro { font-size: 15.5px; line-height: 1.7; color: var(--muted); margin-bottom: 1.75rem; font-weight: 400; }
-  .contact-links { display: flex; flex-direction: column; gap: 0.85rem; }
-  .contact-link { display: flex; align-items: center; gap: 16px; padding: 1.25rem 1.5rem; border-radius: var(--r);
-    background: var(--surface); text-decoration: none; color: var(--text); transition: transform 0.2s, border-color 0.2s;
-    border: 1px solid var(--border); box-shadow: 0 2px 10px rgba(15,23,42,0.02); }
-  .contact-link:hover { transform: translateX(4px); border-color: #94a3b8; }
-  .contact-link-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-  .contact-link-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
-    display: inline-block; padding: 3px 9px; border-radius: 6px; width: fit-content; }
-  .contact-link-value { font-size: 14px; color: var(--text); font-weight: 600; word-break: break-all; }
-  .contact-arrow { margin-left: auto; color: var(--muted); font-size: 16px; font-weight: 600; flex-shrink: 0; transition: color 0.2s; }
-  .contact-link:hover .contact-arrow { color: var(--primary); }
-
-  /* Footer */
-  footer { text-align: center; padding: 2rem 1rem 2.5rem; font-size: 12px; color: var(--muted); border-top: 1px solid var(--border); margin-top: auto; }
-
-  /* Responsive */
-  @media (max-width: 860px) {
-    .hero-wrapper { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem 1.25rem 1.5rem; }
-    .about-layout { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.5rem 1.25rem 3rem; }
-  }
-  @media (max-width: 640px) {
-    .nav-inner { padding: 0.85rem 1.25rem; justify-content: center; }
-    .nav-name { width: 100%; justify-content: center; }
-    .nav-links { width: 100%; justify-content: center; }
-    .nav-links a { padding: 7px 12px; font-size: 12px; }
-    .hero-badge { font-size: 11px; margin-bottom: 1.25rem; }
-    .hero-desc { font-size: 15px; }
-    .btn { padding: 11px 18px; font-size: 13px; width: 100%; justify-content: center; }
-    .hero-links { flex-direction: column; }
-    .skills-strip { padding: 1rem 1.25rem 3rem; grid-template-columns: 1fr; }
-    .page-header { padding: 2.25rem 1.25rem 0.5rem; }
-    .projects-grid { padding: 1.25rem 1.25rem 3rem; grid-template-columns: 1fr; }
-    .contact-layout { padding: 1.25rem 1.25rem 3rem; }
-    .contact-link { padding: 1.1rem; }
-  }
-
-:root{--bg:#f3f6fa;--primary:#326da5;--primary-hover:#245581;--primary-light:#eaf2fa;--primary-border:#c7d9eb;--text:#192b40;--muted:#506176;--border:#dce4ed;--blue-text:#285c90;--blue-bar:#3977b2;--amber-text:#95631f;--amber-bar:#b98a45;--teal-text:#17736b;--teal-bar:#258b80;--purple-text:#625c89;--purple-bar:#8780a8;--coral-text:#a35d4c;--coral-bar:#bb806e;--r:12px}
-nav{background:rgba(243,246,250,.96)} .nav-links{background:transparent;border:0}.nav-links a.active{background:var(--primary-light);color:var(--primary-hover)}
-.page{display:block;flex:none;animation:none;scroll-margin-top:90px} .page:not(#home){border-top:1px solid var(--border)}
-.hero-wrapper{padding-top:3.8rem}.hero-name{font-size:clamp(32px,4.6vw,48px)} .hero-desc{margin-bottom:1.25rem}.hero-desc strong{color:var(--text);font-weight:600}
-.availability{display:flex;align-items:baseline;gap:9px;color:#176b60;font-size:13px;font-weight:600;line-height:1.5;margin-bottom:1.5rem}
-.avatar-wrap{width:72px;height:72px}.hero-card{box-shadow:none}.home-section-label{padding:0 2.5rem;font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--muted)}
-.skills-strip{padding-top:1rem}.skill-pill{border:0;border-top:2px solid var(--border);border-radius:0;background:transparent;box-shadow:none;padding:1rem 0}.skill-pill:hover{transform:none}.skill-pill-title{padding:0;background:transparent;border:0}.project-card{cursor:pointer;box-shadow:none}.project-card::before{height:3px}.project-card:hover::before{height:3px}.project-kind{font-size:11px;color:var(--muted)}
-.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--border);margin-top:3px}.metrics strong{display:block;font-family:var(--round);font-size:23px;color:var(--primary-hover);letter-spacing:-.03em}.metrics small{display:block;font-size:11px;color:var(--muted);line-height:1.4}
-.project-tags .project-tag,.coursework-tag{background:#f1f5f9;border:1px solid #e2e8f0;color:#465b72}.about-card,.sidebar-block,.contact-link{box-shadow:none}.about-card{background:transparent;border:0;border-bottom:1px solid var(--border);padding:1.25rem 0;border-radius:0}.contact-layout{max-width:800px}.contact-links{display:grid;grid-template-columns:1fr 1fr}.contact-link-value{word-break:break-word}.btn:focus-visible,a:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
-@media(min-width:861px){.projects-grid{grid-template-columns:repeat(6,1fr)}.project-card{grid-column:span 2}.project-card:nth-child(-n+2){grid-column:span 3}.skills-strip{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:640px){.page{scroll-margin-top:120px}.home-section-label{padding:0 1.25rem}.skills-strip{grid-template-columns:1fr 1fr}.contact-links{grid-template-columns:1fr}.hero-wrapper{padding-top:2rem}.nav-links a{padding:7px 10px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-/* Refined visual system */
-:root{--max-w:1240px;--bg:#f4f7fb;--surface:#fff;--text:#1c3554;--muted:#52677e;--primary:#285eae;--primary-hover:#204d91;--primary-light:#eaf1fc;--border:#dbe4ee;--blue-text:#285eae;--teal-text:#19766d;--purple-text:#635a92;--coral-text:#a45d52;--amber-text:#9a702f;--r:12px}
-nav{background:rgba(255,255,255,.96)}.nav-inner{padding-top:1.05rem;padding-bottom:1.05rem}.nav-links{gap:.5rem;padding:0}.nav-links a{border-radius:0;border-bottom:2px solid transparent;padding:9px 12px}.nav-links a.active{background:transparent;color:var(--primary);border-bottom-color:var(--primary)}
-.hero-wrapper{grid-template-columns:minmax(0,1fr) 230px;gap:3rem;padding-top:3.7rem;padding-bottom:2.6rem}.hero-name{font-size:clamp(32px,4.5vw,55px);line-height:1.15;margin-bottom:1.35rem;letter-spacing:-.045em}.hero-desc{max-width:760px;font-size:16px;line-height:1.8;margin-bottom:1.6rem}.hero-card{border:0;background:transparent;padding:0;box-shadow:none}.hero-card-profile{border:0;padding:0;flex-direction:column;text-align:center;gap:16px}.avatar-wrap{width:164px;height:164px;border:2px solid #c9daef}.avatar-fallback{font-size:44px}.profile-meta{gap:5px}.profile-meta-name{font-size:19px}.profile-meta-role{font-size:13px}.profile-meta-loc{font-size:12px}.availability{display:flex;flex-direction:column;align-items:flex-start;gap:4px;border-left:3px solid #258b80;padding:3px 0 3px 14px;color:var(--text);margin-bottom:1.65rem;font-size:14px}.availability small{color:var(--muted);font-size:13px;font-weight:400}.btn{border-radius:8px;box-shadow:none;font-size:13px;padding:12px 19px}.btn:hover{transform:none}.btn-secondary:hover{background:#edf3fa;border-color:#a9bfdc}
-.skills-strip{gap:0;padding-top:1.5rem;padding-bottom:3.7rem}.skill-pill{border:0;border-left:1px solid var(--border);padding:4px 20px;background:transparent}.skill-pill:first-child{border-left:0;padding-left:0}.skill-pill-title{font-size:11.5px;margin-bottom:8px}.skill-pill-text{font-size:13px;line-height:1.65}.page-header{padding-top:3rem}.page-title{font-size:32px}.page-subtitle{line-height:1.6}.project-card{padding:1.55rem;gap:8px;border-radius:12px}.project-card::before{height:2px;opacity:.7}.project-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px #1c35540b;border-color:#b9cce2}.project-kind{font-size:11px}.project-title{font-size:19px}.project-desc{line-height:1.7}.metrics{background:#f4f7fb;border:0;border-radius:8px;padding:12px;gap:16px}.metrics strong{color:var(--primary)}.project-link-hint{color:var(--primary);font-size:12px}.project-card:hover .project-link-hint{transform:none;text-decoration:underline}.about-card{padding:1.15rem 0 1.5rem}.about-card-label,.sidebar-label{font-size:12px;letter-spacing:.045em}.sidebar-block{border-radius:12px}.contact-layout{max-width:none}.contact-link{border-radius:10px}.contact-link:hover{transform:none;background:#f9fbfe}.contact-link-label{background:transparent;border:0;padding:0}.contact-link-value{font-size:14px}footer{background:#fff}
-@media(min-width:861px){#home{min-height:calc(100svh - 76px);display:flex;flex-direction:column;justify-content:center}.skills-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:860px){.hero-wrapper{grid-template-columns:minmax(0,1fr) 160px;gap:1.4rem;padding-top:2.5rem}.avatar-wrap{width:118px;height:118px}.skills-strip{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:1.25rem}.skill-pill:nth-child(odd){border-left:0;padding-left:0}}
-@media(max-width:640px){.hero-wrapper{grid-template-columns:1fr;gap:2rem}.hero-card{grid-row:1}.hero-card-profile{flex-direction:row;text-align:left;gap:12px}.avatar-wrap{width:65px;height:65px}.avatar-fallback{font-size:22px}.hero-name{font-size:clamp(29px,8vw,40px)}.hero-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}.btn{padding:11px 8px}.skill-pill{padding:4px 12px}.skill-pill-title{font-size:10.5px}.nav-links{gap:0}.nav-links a{padding:7px 10px}.page-header{padding-top:2.2rem}.project-card{padding:1.25rem}}
-
-:root{--bg:#f3f6fa;--primary:#386ca8;--primary-hover:#285584;--blue-bar:#386ca8;--teal-bar:#438a80;--purple-bar:#8274a4;--coral-bar:#b87570;--amber-bar:#b99a65;--blue-text:#386ca8;--teal-text:#34786e;--purple-text:#71638f;--coral-text:#a45d52;--amber-text:#84652f}
-.avatar-wrap{border-radius:18px}.project-card{padding:0;gap:0;overflow:hidden;display:flex;flex-direction:column;min-width:0}.project-card::before{display:none}.project-illustration{display:block;width:100%;aspect-ratio: 16/8;object-fit:cover;object-position:center;border-bottom:1px solid var(--border)}.project-content{display:flex;flex-direction:column;gap:9px;padding:1.25rem;flex:1}.project-content .project-meta{margin-top:auto}.project-category{font-size:11px}.project-card:nth-child(-n+2) .project-title{font-size:22px}.project-card:nth-child(-n+2) .project-illustration{aspect-ratio: 16/7}.project-card:nth-child(-n+2) .project-content{padding:1.5rem}.project-card:nth-child(n+3) .project-desc{font-size:13px}.project-card:focus-visible{outline:3px solid var(--primary);outline-offset:3px}.project-card .project-tag{background:var(--bg)}
-@media(min-width:861px){.projects-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:1.25rem}.project-card{grid-column:span 2}.project-card:nth-child(-n+2){grid-column:span 3}}
-@media(max-width:860px){.projects-grid{grid-template-columns:1fr}.project-card{padding:0}.project-card:nth-child(-n+2) .project-illustration{aspect-ratio:16/8}}
-
-.project-illustration,.project-card:nth-child(-n+2) .project-illustration{width:100%;height:clamp(135px,15vw,185px);aspect-ratio:auto;object-fit:contain;box-sizing:border-box;padding:10px 16px;background:#e8eff7}.project-card:nth-child(n+3) .project-illustration{height:clamp(125px,13vw,155px)}.project-card:nth-child(2) .project-illustration{background:#e8f2f2}.project-card:nth-child(3) .project-illustration,.project-card:nth-child(4) .project-illustration,.project-card:nth-child(5) .project-illustration{background:#eeebf6}@media(max-width:860px){.project-card .project-illustration,.project-card:nth-child(-n+2) .project-illustration,.project-card:nth-child(n+3) .project-illustration{height:180px}}
-
-/* Inline project artwork: no separate banner, no crop. */
-.project-heading{display:grid;grid-template-columns:minmax(0,1fr) 110px;align-items:center;gap:14px;min-height:94px;margin-bottom:3px}
-.project-heading-text{display:flex;flex-direction:column;gap:8px;min-width:0}
-.project-card:nth-child(-n+2) .project-heading{grid-template-columns:minmax(0,1fr) 150px;min-height:112px;gap:18px}
-.project-card .project-heading .project-illustration{display:block;width:100%;height:94px;max-width:100%;aspect-ratio:auto;object-fit:contain;padding:0;border:0;background:transparent;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse closest-side,black 63%,rgba(0,0,0,.8) 84%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse closest-side,black 63%,rgba(0,0,0,.8) 84%,transparent 100%)}
-.project-card:nth-child(-n+2) .project-heading .project-illustration{height:120px}
-.project-heading .project-title{overflow-wrap:anywhere}
-@media(max-width:1100px) and (min-width:861px){.project-heading{grid-template-columns:minmax(0,1fr) 78px;gap:9px}.project-card:nth-child(-n+2) .project-heading{grid-template-columns:minmax(0,1fr) 110px;gap:12px}}
-@media(max-width:480px){.project-card:nth-child(-n+2) .project-heading,.project-heading{grid-template-columns:minmax(0,1fr) 88px;gap:10px;min-height:90px}.project-card:nth-child(-n+2) .project-heading .project-illustration{height:94px}}
-
-
-.project-card .project-heading .project-illustration{aspect-ratio:16/9;height:auto;mix-blend-mode:normal;mask-image:none;-webkit-mask-image:none;object-fit:contain}.project-card:nth-child(-n+2) .project-heading .project-illustration{height:auto;aspect-ratio:16/9}
-
-/* Final colour accents and illustration sizing */
-:root{--primary:#3069b3;--primary-hover:#24558f;--blue-text:#2d65a8;--teal-text:#257c70;--purple-text:#75609c;--coral-text:#aa584b;--amber-text:#94621e}
-.accent-amber{--project-accent:#94621e;--project-tint:#fbf4e7;--project-line:#cc9b51;--project-edge:#ead8b7}
-.accent-blue{--project-accent:#2d65a8;--project-tint:#eef4fc;--project-line:#6593ca;--project-edge:#d5e3f5}
-.accent-coral{--project-accent:#aa584b;--project-tint:#fcf0ed;--project-line:#cb887c;--project-edge:#efd5cf}
-.accent-teal{--project-accent:#257c70;--project-tint:#edf7f4;--project-line:#59a497;--project-edge:#cee7e1}
-.accent-purple{--project-accent:#75609c;--project-tint:#f3eff9;--project-line:#a391c4;--project-edge:#e2d9ef}
-.project-card{border-top:3px solid var(--project-line)}
-.project-card .metrics{background:var(--project-tint)}
-.project-card .metrics strong,.project-card .project-link-hint,.project-card:hover .project-link-hint{color:var(--project-accent)}
-.project-card .project-tags .project-tag{background:var(--project-tint);color:var(--project-accent);border-color:var(--project-edge)}
-.skill-pill-title.theme-blue{color:var(--blue-text)}.skill-pill-title.theme-teal{color:var(--teal-text)}.skill-pill-title.theme-purple{color:var(--purple-text)}.skill-pill-title.theme-amber{color:var(--amber-text)}
-.project-heading{grid-template-columns:minmax(0,1fr) 132px;gap:12px}
-.project-card:nth-child(-n+2) .project-heading{grid-template-columns:minmax(0,1fr) 180px;gap:14px}
-@media(max-width:1100px) and (min-width:861px){.project-heading{grid-template-columns:minmax(0,1fr) 94px;gap:9px}.project-card:nth-child(-n+2) .project-heading{grid-template-columns:minmax(0,1fr) 132px;gap:12px}}
-@media(max-width:480px){.project-card:nth-child(-n+2) .project-heading,.project-heading{grid-template-columns:minmax(0,1fr) 100px;gap:8px;min-height:90px}}
-
-/* Bilingual switch: preserves existing design */
-.language-switch{display:flex;gap:3px;padding:3px;border:1px solid var(--border);border-radius:10px;background:var(--surface);margin-left:4px}
-.lang-button{border:0;border-radius:7px;padding:7px 11px;background:transparent;color:var(--muted);font:600 12px var(--sans);cursor:pointer}
-.lang-button[aria-pressed="true"]{background:var(--primary);color:white}
-.lang-button:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
-@media(max-width:650px){.nav-inner{padding:0.8rem 1rem}.language-switch{margin-left:auto}.lang-button{padding:6px 9px}}
-
-/* GitHub project icons */
-.project-github-icon{position:absolute;top:10px;right:12px;display:flex;align-items:center;justify-content:center;width:30px;height:30px;color:var(--muted);border-radius:7px;transition:color .2s,background .2s;z-index:1}
-.project-card:hover .project-github-icon,.project-card:focus-visible .project-github-icon{color:var(--primary);background:var(--primary-light)}
-.project-card .project-heading{padding-right:25px}
-</style>
-</head>
+<link href="css/style.css" rel="stylesheet"/>
+<script defer="True" src="js/main.js"></script><script defer="True" src="js/i18n.js"></script></head>
 <body>
 <nav>
 <div class="nav-inner">
 <a class="nav-name" href="#home"><span class="nav-dot"></span>Marco Zanovello</a>
 <div class="nav-links">
-<a class="active" href="#home" id="nav-home">Home</a>
-<a href="#projects" id="nav-projects"><span data-i18n="0">Projects</span></a>
-<a href="#about" id="nav-about"><span data-i18n="1">About</span></a>
-<a href="#contact" id="nav-contact"><span data-i18n="2">Contact</span></a>
+<a class="active" data-i18n="navigation.home" href="#home" id="nav-home">Home</a>
+<a href="#projects" id="nav-projects"><span data-i18n="navigation.projects">Projects</span></a>
+<a href="#about" id="nav-about"><span data-i18n="navigation.about">About</span></a>
+<a href="#contact" id="nav-contact"><span data-i18n="navigation.contact">Contact</span></a>
 </div>
 <div aria-label="Language / Lingua" class="language-switch" role="group"><button aria-pressed="true" class="lang-button" data-lang="en" type="button">EN</button><button aria-pressed="false" class="lang-button" data-lang="it" type="button">IT</button></div></div>
 </nav>
 <div class="page active" id="home">
 <div class="hero-wrapper">
 <div class="hero-main">
-<h1 class="hero-name"><span data-i18n="3">I'm Marco.</span><br/><span class="highlight"><span data-i18n="4">ICT Engineering MSc Student</span></span></h1>
-<p class="hero-desc"><span data-i18n="5">I’m a Master’s student at the University of Padova with a strong interest in applied AI, machine learning and data science. My academic projects combine model development, signal processing, computer vision and experimental evaluation to address engineering problems.</span></p>
-<div class="availability"><strong><span data-i18n="6">Available for a curricular internship &amp; Master’s thesis</span></strong><small><span data-i18n="7">All MSc coursework completed</span></small></div><div class="hero-links">
-<a class="btn btn-primary" href="#projects"><span data-i18n="8">See my projects</span></a>
-<a class="btn btn-secondary" data-cv-link="true" href="Zanovello_Marco_CV.pdf" rel="noopener noreferrer" target="_blank"><span data-i18n="9">Download CV (EN)</span></a>
-<a class="btn btn-secondary" href="https://github.com/marcozanovello" rel="noopener noreferrer" target="_blank">GitHub</a>
-<a class="btn btn-secondary" href="https://www.linkedin.com/in/marco-zanovello-2b1b01197" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<h1 class="hero-name"><span data-i18n="home.greeting">I'm Marco.</span><br/><span class="highlight"><span data-i18n="home.title">ICT Engineering MSc Candidate</span></span></h1>
+<p class="hero-desc"><span data-i18n="home.description">I am completing my Master’s degree at the University of Padova, with a Bachelor’s degree in Information Engineering. My academic projects combine machine learning, data science, signal processing and computer vision, with a focus on experimental evaluation.</span></p>
+<div class="availability"><strong><span data-i18n="home.availability">Available for full-time employment</span></strong><small><span data-i18n="home.education_status">All MSc coursework completed</span></small></div><div class="hero-links">
+<a class="btn btn-primary" href="#projects"><span data-i18n="home.projects_button">See my projects</span></a>
+<a class="btn btn-secondary" data-cv-link="true" href="Zanovello_Marco_CV.pdf" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="brand-icon" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></g></svg><span data-i18n="home.cv_button">Download CV (EN)</span></a>
+<a class="btn btn-secondary" href="https://github.com/marcozanovello" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"></path></svg>GitHub</a>
+<a class="btn btn-secondary" href="https://www.linkedin.com/in/marco-zanovello-2b1b01197" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05a3.75 3.75 0 0 1 3.37-1.85c3.6 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg>LinkedIn</a>
 </div>
 </div>
 <div class="hero-card">
@@ -322,243 +45,203 @@ nav{background:rgba(255,255,255,.96)}.nav-inner{padding-top:1.05rem;padding-bott
 </div>
 <div class="profile-meta">
 <span class="profile-meta-name">Marco Zanovello</span>
-<span class="profile-meta-role"><span data-i18n="10">ICT Engineering · Life &amp; Health</span></span>
-<span class="profile-meta-loc"><span data-i18n="11">Padova, Italy</span></span>
+<span class="profile-meta-role"><span data-i18n="home.profile_role">ICT Engineering · Life &amp; Health</span></span>
+<span class="profile-meta-loc"><span data-i18n="home.location">Padova, Italy</span></span>
 </div>
 </div>
 </div>
 </div>
 <div class="skills-strip">
 <div class="skill-pill">
-<div class="skill-pill-title theme-blue"><span data-i18n="12">Programming</span></div>
+<div class="skill-pill-title theme-blue"><span data-i18n="skills.programming">Programming</span></div>
 <div class="skill-pill-text">Python, SQL, C, Java, MATLAB(basic)</div>
 </div>
 <div class="skill-pill">
-<div class="skill-pill-title theme-purple"><span data-i18n="13">AI &amp; Machine Learning</span></div>
+<div class="skill-pill-title theme-purple"><span data-i18n="skills.ai">AI &amp; Machine Learning</span></div>
 <div class="skill-pill-text">PyTorch, TensorFlow, scikit-learn, OpenCV</div>
 </div>
 <div class="skill-pill">
-<div class="skill-pill-title theme-teal"><span data-i18n="14">Data &amp; Signal Processing</span></div>
-<div class="skill-pill-text"><span data-i18n="15">Time-Series Forecasting, EEG Analysis, Statistical Analysis</span></div>
+<div class="skill-pill-title theme-teal"><span data-i18n="skills.data">Data &amp; Signal Processing</span></div>
+<div class="skill-pill-text"><span data-i18n="skills.data_description">Time-Series Forecasting, EEG Analysis, Statistical Analysis</span></div>
 </div>
 <div class="skill-pill">
-<div class="skill-pill-title theme-amber"><span data-i18n="16">Databases &amp; Tools</span></div>
-<div class="skill-pill-text"><span data-i18n="17">PostgreSQL, ER Modeling, Git, LaTeX</span></div>
+<div class="skill-pill-title theme-amber"><span data-i18n="skills.tools">Databases &amp; Tools</span></div>
+<div class="skill-pill-text"><span data-i18n="skills.tools_description">PostgreSQL, ER Modeling, Git, LaTeX</span></div>
 </div>
 </div>
 </div>
 <div class="page" id="projects">
 <div class="page-header">
-<h2 class="page-title"><span data-i18n="18">Projects</span></h2>
-<p class="page-subtitle"><span data-i18n="19">Selected academic projects, from model development and experimental evaluation to computer vision and data engineering.</span></p>
+<h2 class="page-title"><span data-i18n="navigation.projects">Projects</span></h2>
+<p class="page-subtitle"><span data-i18n="projects.subtitle">Selected academic projects, from model development and experimental evaluation to computer vision and data engineering.</span></p>
 </div>
 <div class="projects-grid">
-<a class="project-card accent-amber" href="https://github.com/marcozanovello/electricity-load-forecasting" rel="noopener noreferrer" target="_blank"><span class="project-github-icon" title="View source code"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></span><div class="project-content">
-<div class="project-heading"><div class="project-heading-text"><span class="project-category text-amber"><span data-i18n="20">Time-Series Analysis</span></span><span class="project-kind"><span data-i18n="21">Academic team project</span></span>
-<div class="project-title"><span data-i18n="22">Electricity Load</span><br/><span data-i18n="23">Forecasting</span></div></div><img alt="Electricity grid and illustrative forecast" class="project-illustration" height="450" loading="lazy" src="assets/electricity.webp" width="800"/></div>
-<div class="project-desc"><span data-i18n="24">Designed and evaluated single-scale and multi-scale 1D CNNs inspired by TimesNet for electricity load forecasting. Investigated seasonal imbalance in data splitting, introduced a calendar-year evaluation protocol and assessed robustness across three random seeds.</span></div><div class="metrics"><div><strong>24–27%</strong><small><span data-i18n="25">lower test MSE vs. baseline</span></small></div><div><strong>17.7%</strong><small><span data-i18n="26">fewer trainable parameters</span></small></div></div>
+<a class="project-card accent-amber" href="https://github.com/marcozanovello/electricity-load-forecasting" rel="noopener noreferrer" target="_blank"><div class="project-content">
+<div class="project-heading"><div class="project-heading-text"><span class="project-category text-amber"><span data-i18n="projects.forecasting.category">Time-Series Analysis</span></span><span class="project-kind"><span data-i18n="projects.team">Academic team project</span></span>
+<div class="project-title"><span data-i18n="projects.forecasting.title_first">Electricity Load</span><br/><span data-i18n="projects.forecasting.title_second">Forecasting</span></div></div><img alt="Electricity grid and illustrative forecast" class="project-illustration" height="450" loading="lazy" src="assets/electricity.webp" width="800"/></div>
+<div class="project-desc"><span data-i18n="projects.forecasting.description">Designed and evaluated single-scale and multi-scale 1D CNNs inspired by TimesNet for electricity load forecasting. Investigated seasonal imbalance in data splitting, introduced a calendar-year evaluation protocol and assessed robustness across three random seeds.</span></div><div class="metrics"><div><strong>24–27%</strong><small><span data-i18n="projects.forecasting.mse">lower test MSE vs. baseline</span></small></div><div><strong>17.7%</strong><small><span data-i18n="projects.forecasting.parameters">fewer trainable parameters</span></small></div></div>
 <div class="project-meta">
 <div class="project-tags">
-<span class="project-tag theme-amber"><span data-i18n="27">Time-Series</span></span>
+<span class="project-tag theme-amber"><span data-i18n="projects.forecasting.tag">Time-Series</span></span>
 <span class="project-tag theme-amber">Deep Learning</span>
 </div>
-<span class="project-link-hint">Repository</span>
+<span class="project-link-hint"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"></path></svg><span data-i18n="projects.repository">Repository</span></span>
 </div>
-</div></a><a class="project-card accent-blue" href="https://github.com/marcozanovello/eeg-motor-imagery-classification" rel="noopener noreferrer" target="_blank"><span class="project-github-icon" title="View source code"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></span><div class="project-content">
-<div class="project-heading"><div class="project-heading-text"><span class="project-category text-blue"><span data-i18n="28">BCI &amp; Deep Learning</span></span><span class="project-kind"><span data-i18n="29">Academic team project</span></span>
-<div class="project-title"><span data-i18n="30">EEG Motor Imagery Classification</span></div></div><img alt="EEG cap, brain and signal traces" class="project-illustration" height="450" loading="lazy" src="assets/eeg.webp" width="800"/></div>
-<div class="project-desc"><span data-i18n="31">Developed a lightweight multi-scale Inception CNN for three-class EEG motor imagery classification and benchmarked it against EEGNet. Evaluated cross-subject generalization, computational efficiency and learned feature representations on the Kaya dataset across five random seeds.</span></div><div class="metrics"><div><strong>≈69%</strong><small><span data-i18n="32">mean test accuracy</span></small></div><div><strong>≈2.7k</strong><small><span data-i18n="33">model parameters</span></small></div></div>
+</div></a><a class="project-card accent-blue" href="https://github.com/marcozanovello/eeg-motor-imagery-classification" rel="noopener noreferrer" target="_blank"><div class="project-content">
+<div class="project-heading"><div class="project-heading-text"><span class="project-category text-blue"><span data-i18n="projects.eeg.category">BCI &amp; Deep Learning</span></span><span class="project-kind"><span data-i18n="projects.team">Academic team project</span></span>
+<div class="project-title"><span data-i18n="projects.eeg.title">EEG Motor Imagery Classification</span></div></div><img alt="EEG cap, brain and signal traces" class="project-illustration" height="450" loading="lazy" src="assets/eeg.webp" width="800"/></div>
+<div class="project-desc"><span data-i18n="projects.eeg.description">Developed a lightweight multi-scale Inception CNN for three-class EEG motor imagery classification and benchmarked it against EEGNet. Evaluated cross-subject generalization, computational efficiency and learned feature representations on the Kaya dataset across five random seeds.</span></div><div class="metrics"><div><strong>≈69%</strong><small><span data-i18n="projects.eeg.accuracy">mean test accuracy</span></small></div><div><strong>≈2.7k</strong><small><span data-i18n="projects.eeg.parameters">model parameters</span></small></div></div>
 <div class="project-meta">
 <div class="project-tags">
 <span class="project-tag theme-blue">EEG / BCI</span>
 <span class="project-tag theme-blue">TensorFlow</span>
 </div>
-<span class="project-link-hint">Repository</span>
+<span class="project-link-hint"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"></path></svg><span data-i18n="projects.repository">Repository</span></span>
 </div>
-</div></a><a class="project-card accent-coral" href="https://github.com/marcozanovello/puzzle-reconstruction-cv" rel="noopener noreferrer" target="_blank"><span class="project-github-icon" title="View source code"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></span><div class="project-content">
-<div class="project-heading"><div class="project-heading-text"><span class="project-category text-coral">Computer Vision</span><span class="project-kind"><span data-i18n="34">Individual academic project</span></span>
-<div class="project-title"><span data-i18n="35">Puzzle Reconstruction</span></div></div><img alt="Puzzle pieces and feature matching" class="project-illustration" height="450" loading="lazy" src="assets/puzzle.webp" width="800"/></div>
-<div class="project-desc"><span data-i18n="36">Developed a reference-based jigsaw puzzle reconstruction pipeline using image segmentation, SIFT feature matching, homography and affine transformations. Evaluated the robustness and limitations of classical computer vision techniques on puzzles of varying complexity.</span></div>
+</div></a><a class="project-card accent-coral" href="https://github.com/marcozanovello/puzzle-reconstruction-cv" rel="noopener noreferrer" target="_blank"><div class="project-content">
+<div class="project-heading"><div class="project-heading-text"><span class="project-category text-coral">Computer Vision</span><span class="project-kind"><span data-i18n="projects.individual">Individual academic project</span></span>
+<div class="project-title"><span data-i18n="projects.puzzle.title">Puzzle Reconstruction</span></div></div><img alt="Puzzle pieces and feature matching" class="project-illustration" height="450" loading="lazy" src="assets/puzzle.webp" width="800"/></div>
+<div class="project-desc"><span data-i18n="projects.puzzle.description">Developed a reference-based jigsaw puzzle reconstruction pipeline using image segmentation, SIFT feature matching, homography and affine transformations. Evaluated the robustness and limitations of classical computer vision techniques on puzzles of varying complexity.</span></div>
 <div class="project-meta">
 <div class="project-tags">
 <span class="project-tag theme-coral">OpenCV</span>
 <span class="project-tag theme-coral">SIFT</span>
 </div>
-<span class="project-link-hint">Repository</span>
+<span class="project-link-hint"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"></path></svg><span data-i18n="projects.repository">Repository</span></span>
 </div>
-</div></a><a class="project-card accent-teal" href="https://github.com/marcozanovello/neural-connectivity-analysis" rel="noopener noreferrer" target="_blank"><span class="project-github-icon" title="View source code"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></span><div class="project-content">
-<div class="project-heading"><div class="project-heading-text"><span class="project-category text-teal"><span data-i18n="37">Biomedical Signal Processing</span></span><span class="project-kind"><span data-i18n="38">Academic team project</span></span>
-<div class="project-title"><span data-i18n="39">Neural Connectivity Analysis</span></div></div><img alt="Brain network and connectivity matrix" class="project-illustration" height="450" loading="lazy" src="assets/connectivity.webp" width="800"/></div>
-<div class="project-desc"><span data-i18n="40">
-        Analyzed functional and directed brain connectivity from EEG recordings using Hilbert-based phase extraction, PLV, PLI and Phase Transfer Entropy. Applied graph-theoretical methods to investigate network topology, centrality and thresholding.
-      </span></div>
+</div></a><a class="project-card accent-teal" href="https://github.com/marcozanovello/neural-connectivity-analysis" rel="noopener noreferrer" target="_blank"><div class="project-content">
+<div class="project-heading"><div class="project-heading-text"><span class="project-category text-teal"><span data-i18n="projects.connectivity.category">Biomedical Signal Processing</span></span><span class="project-kind"><span data-i18n="projects.team">Academic team project</span></span>
+<div class="project-title"><span data-i18n="projects.connectivity.title">Neural Connectivity Analysis</span></div></div><img alt="Brain network and connectivity matrix" class="project-illustration" height="450" loading="lazy" src="assets/connectivity.webp" width="800"/></div>
+<div class="project-desc"><span data-i18n="projects.connectivity.description">Analyzed functional and directed brain connectivity from EEG recordings using Hilbert-based phase extraction, PLV, PLI and Phase Transfer Entropy. Applied graph-theoretical methods to investigate network topology, centrality and thresholding.</span></div>
 <div class="project-meta">
 <div class="project-tags">
 <span class="project-tag theme-teal">PLV / PLI</span>
-<span class="project-tag theme-teal"><span data-i18n="41">Graph Theory</span></span>
+<span class="project-tag theme-teal"><span data-i18n="projects.connectivity.tag">Graph Theory</span></span>
 </div>
-<span class="project-link-hint">Repository</span>
+<span class="project-link-hint"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"></path></svg><span data-i18n="projects.repository">Repository</span></span>
 </div>
-</div></a><a class="project-card accent-purple" href="https://github.com/marcozanovello/stadium-ticketing-database" rel="noopener noreferrer" target="_blank"><span class="project-github-icon" title="View source code"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></span><div class="project-content">
-<div class="project-heading"><div class="project-heading-text"><span class="project-category text-purple"><span data-i18n="42">Data Architecture</span></span><span class="project-kind"><span data-i18n="43">Academic team project</span></span>
-<div class="project-title"><span data-i18n="44">Stadium Ticketing Database</span></div></div><img alt="Football stadium connected to a database" class="project-illustration" height="450" loading="lazy" src="assets/stadium.webp" width="800"/></div>
-<div class="project-desc"><span data-i18n="45">
-        Designed and implemented a relational database for football stadium ticketing, covering requirements analysis, conceptual and logical modeling, and PostgreSQL implementation with custom triggers, integrity constraints and analytical SQL queries.
-      </span></div>
+</div></a><a class="project-card accent-purple" href="https://github.com/marcozanovello/stadium-ticketing-database" rel="noopener noreferrer" target="_blank"><div class="project-content">
+<div class="project-heading"><div class="project-heading-text"><span class="project-category text-purple"><span data-i18n="projects.database.category">Data Architecture</span></span><span class="project-kind"><span data-i18n="projects.team">Academic team project</span></span>
+<div class="project-title"><span data-i18n="projects.database.title">Stadium Ticketing Database</span></div></div><img alt="Football stadium connected to a database" class="project-illustration" height="450" loading="lazy" src="assets/stadium.webp" width="800"/></div>
+<div class="project-desc"><span data-i18n="projects.database.description">Designed and implemented a relational database for football stadium ticketing, covering requirements analysis, conceptual and logical modeling, and PostgreSQL implementation with custom triggers, integrity constraints and analytical SQL queries.</span></div>
 <div class="project-meta">
 <div class="project-tags">
 <span class="project-tag theme-purple">PostgreSQL</span>
-<span class="project-tag theme-purple"><span data-i18n="46">ER Design</span></span>
+<span class="project-tag theme-purple"><span data-i18n="projects.database.tag">ER Design</span></span>
 </div>
-<span class="project-link-hint">Repository</span>
+<span class="project-link-hint"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"></path></svg><span data-i18n="projects.repository">Repository</span></span>
 </div>
 </div></a></div>
 </div>
 <div class="page" id="about">
 <div class="page-header">
-<h2 class="page-title"><span data-i18n="47">About</span></h2>
-<p class="page-subtitle"><span data-i18n="48">Academic background, technical focus, and personal interests.</span></p>
+<h2 class="page-title"><span data-i18n="navigation.about">About</span></h2>
+<p class="page-subtitle"><span data-i18n="about.subtitle">Academic background, technical focus, and personal interests.</span></p>
 </div>
 <div class="about-layout">
 <div>
 <div class="about-card">
-<div class="about-card-label"><span data-i18n="49">Background</span></div>
-<p class="about-text"><span data-i18n="50">I am a Master’s student in ICT for Internet and Multimedia at the </span><strong><span data-i18n="51">University of Padova</span></strong><span data-i18n="52"> (Life and Health curriculum), with all graduate coursework examinations completed. I am seeking a </span><strong><span data-i18n="53">4–6 month curricular internship</span></strong><span data-i18n="54"> in AI, machine learning, computer vision or data science, as part of my Master’s thesis, ideally in an applied research or R&amp;D environment. My Bachelor’s degree in Information Engineering included a thesis on modeling and control of convertiplane flight dynamics.</span></p>
+<div class="about-card-label"><span data-i18n="about.background_label">Background</span></div>
+<p class="about-text" data-i18n="about.background">I am completing my Master’s degree in ICT for Internet and Multimedia (Life and Health curriculum) at the University of Padova, with all examinations completed. I hold a Bachelor’s degree in Information Engineering, with a thesis on modeling and control of convertiplane flight dynamics. I am available for full-time junior roles while completing my Master’s degree, and remain open to curricular internships linked to my thesis.</p>
 </div>
 <div class="about-card">
-<div class="about-card-label"><span data-i18n="55">What I've been working on</span></div>
-<p class="about-text"><span data-i18n="56">My interests lie at the intersection of artificial intelligence, engineering and applied mathematics. I enjoy understanding how algorithms work, designing experiments, comparing different approaches and investigating their limitations.</span></p>
+<div class="about-card-label"><span data-i18n="about.interests_label">What I've been working on</span></div>
+<p class="about-text"><span data-i18n="about.interests">My interests lie at the intersection of artificial intelligence, engineering and applied mathematics. I enjoy understanding how algorithms work, designing experiments, comparing different approaches and investigating their limitations.</span></p>
 </div>
 <div class="about-card">
-<div class="about-card-label"><span data-i18n="57">Beyond the screen</span></div>
-<p class="about-text"><span data-i18n="58">
-          When I'm not coding, I enjoy working on hands-on DIY and hardware projects, home improvement, tending my collection of houseplants, strength training, and planning my next trip.
-        </span></p>
+<div class="about-card-label"><span data-i18n="about.personal_label">Beyond the screen</span></div>
+<p class="about-text"><span data-i18n="about.personal">When I'm not coding, I enjoy working on hands-on DIY and hardware projects, home improvement, tending my collection of houseplants, strength training, and planning my next trip.</span></p>
 </div>
 </div>
 <div>
 <div class="sidebar-block">
-<div class="sidebar-label"><span data-i18n="59">Education</span></div>
+<div class="sidebar-label"><span data-i18n="education.title">Education</span></div>
 <div class="sidebar-item">
 <div class="sidebar-dot"></div>
-<div><span data-i18n="60">
-            MSc ICT for Internet and Multimedia
-            </span><span class="sidebar-sub"><span data-i18n="61">Curriculum: Life and Health · University of Padova · 2024 – present</span></span>
+<div><span data-i18n="education.msc">MSc ICT for Internet and Multimedia</span><span class="sidebar-sub"><span data-i18n="education.msc_details">Curriculum: Life and Health · University of Padova · 2024 – present</span></span>
 </div>
 </div>
 <div class="sidebar-item">
 <div class="sidebar-dot"></div>
-<div><span data-i18n="62">
-            BSc Information Engineering
-            </span><span class="sidebar-sub"><span data-i18n="63">University of Padova · 2019 – 2024</span></span>
+<div><span data-i18n="education.bsc">BSc Information Engineering</span><span class="sidebar-sub"><span data-i18n="education.bsc_details">University of Padova · 2019 – 2024</span></span>
 </div>
 </div>
 </div>
 <div class="sidebar-block">
-<div class="sidebar-label"><span data-i18n="64">Key Coursework</span></div>
+<div class="sidebar-label"><span data-i18n="education.coursework">Key Coursework</span></div>
 <div class="coursework-group">
-<div class="coursework-group-label"><span data-i18n="65">ML, Vision &amp; Data</span></div>
+<div class="coursework-group-label"><span data-i18n="education.groups.ml">ML, Vision &amp; Data</span></div>
 <div class="coursework-tags">
-<span class="coursework-tag theme-purple"><span data-i18n="66">Neural Networks &amp; Deep Learning</span></span>
-<span class="coursework-tag theme-purple"><span data-i18n="67">ML for Human Data</span></span>
+<span class="coursework-tag theme-purple"><span data-i18n="education.courses.deep_learning">Neural Networks &amp; Deep Learning</span></span>
+<span class="coursework-tag theme-purple"><span data-i18n="education.courses.human_data">ML for Human Data</span></span>
 <span class="coursework-tag theme-purple">Computer Vision</span>
-<span class="coursework-tag theme-purple"><span data-i18n="68">Stochastic Processes</span></span>
+<span class="coursework-tag theme-purple"><span data-i18n="education.courses.stochastic">Stochastic Processes</span></span>
 </div>
 </div>
 <div class="coursework-group">
-<div class="coursework-group-label"><span data-i18n="69">Healthcare, Rehab &amp; Security</span></div>
+<div class="coursework-group-label"><span data-i18n="education.groups.health">Healthcare, Rehab &amp; Security</span></div>
 <div class="coursework-tags">
-<span class="coursework-tag theme-blue"><span data-i18n="70">Sports Eng. &amp; Rehabilitation Devices</span></span>
-<span class="coursework-tag theme-blue"><span data-i18n="71">Secure Digital Healthcare</span></span>
+<span class="coursework-tag theme-blue"><span data-i18n="education.courses.sports">Sports Eng. &amp; Rehabilitation Devices</span></span>
+<span class="coursework-tag theme-blue"><span data-i18n="education.courses.healthcare">Secure Digital Healthcare</span></span>
 <span class="coursework-tag theme-blue">E-Health</span>
-<span class="coursework-tag theme-blue"><span data-i18n="72">Bioelectromagnetism</span></span>
+<span class="coursework-tag theme-blue"><span data-i18n="education.courses.bio">Bioelectromagnetism</span></span>
 </div>
 </div>
 <div class="coursework-group">
-<div class="coursework-group-label"><span data-i18n="73">Networks, Systems &amp; Management</span></div>
+<div class="coursework-group-label"><span data-i18n="education.groups.systems">Networks, Systems &amp; Management</span></div>
 <div class="coursework-tags">
-<span class="coursework-tag theme-teal"><span data-i18n="74">Foundations of Databases</span></span>
-<span class="coursework-tag theme-teal"><span data-i18n="75">IoT &amp; Smart Cities</span></span>
-<span class="coursework-tag theme-teal"><span data-i18n="76">Network Modeling</span></span>
-<span class="coursework-tag theme-teal"><span data-i18n="77">Optimization Methods</span></span>
-<span class="coursework-tag theme-teal"><span data-i18n="78">Project Management</span></span>
+<span class="coursework-tag theme-teal"><span data-i18n="education.courses.databases">Foundations of Databases</span></span>
+<span class="coursework-tag theme-teal"><span data-i18n="education.courses.iot">IoT &amp; Smart Cities</span></span>
+<span class="coursework-tag theme-teal"><span data-i18n="education.courses.networks">Network Modeling</span></span>
+<span class="coursework-tag theme-teal"><span data-i18n="education.courses.optimization">Optimization Methods</span></span>
+<span class="coursework-tag theme-teal"><span data-i18n="education.courses.management">Project Management</span></span>
 </div>
 </div>
 </div>
 <div class="sidebar-block">
-<div class="sidebar-label"><span data-i18n="79">Languages</span></div>
-<div class="sidebar-item"><div class="sidebar-dot"></div><span data-i18n="80">Italian (Native)</span></div>
-<div class="sidebar-item"><div class="sidebar-dot"></div><span data-i18n="81">English (B2)</span></div>
-<div class="sidebar-item"><div class="sidebar-dot"></div><span data-i18n="82">French (B1)</span></div>
+<div class="sidebar-label"><span data-i18n="languages.title">Languages</span></div>
+<div class="sidebar-item"><div class="sidebar-dot"></div><span data-i18n="languages.italian">Italian (Native)</span></div>
+<div class="sidebar-item"><div class="sidebar-dot"></div><span data-i18n="languages.english">English (B2)</span></div>
+<div class="sidebar-item"><div class="sidebar-dot"></div><span data-i18n="languages.french">French (B1)</span></div>
 </div>
 </div>
 </div>
 </div>
 <div class="page" id="contact">
 <div class="page-header">
-<h2 class="page-title"><span data-i18n="83">Contact</span></h2>
-<p class="page-subtitle"><span data-i18n="84">Let's get in touch.</span></p>
+<h2 class="page-title"><span data-i18n="navigation.contact">Contact</span></h2>
+<p class="page-subtitle"><span data-i18n="contact.subtitle">Let's get in touch.</span></p>
 </div>
 <div class="contact-layout">
-<p class="contact-intro"><span data-i18n="85">I am currently seeking a 4–6 month curricular internship for my Master’s thesis in AI, machine learning, computer vision or data science. I would be happy to discuss potential thesis projects and R&amp;D opportunities.</span></p>
+<p class="contact-intro"><span data-i18n="contact.description">I am open to full-time junior roles in AI, machine learning, data science, computer vision and data engineering, as well as curricular thesis internships. Based in Padova, Italy, I am available for local, hybrid and remote opportunities.</span></p>
 <div class="contact-links">
-<a class="contact-link" href="mailto:zanovellomarco41@gmail.com">
+<a class="contact-link" href="mailto:zanovellomarco41@gmail.com"><svg aria-hidden="true" class="brand-icon" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></svg>
 <div class="contact-link-text">
 <span class="contact-link-label theme-blue">Email</span>
 <span class="contact-link-value">zanovellomarco41@gmail.com</span>
 </div>
 </a>
-<a class="contact-link" href="https://github.com/marcozanovello" rel="noopener noreferrer" target="_blank">
+<a class="contact-link" href="https://github.com/marcozanovello" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.75 10.75 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"></path></svg>
 <div class="contact-link-text">
 <span class="contact-link-label theme-purple">GitHub</span>
 <span class="contact-link-value">github.com/marcozanovello</span>
 </div>
 </a>
-<a class="contact-link" href="https://www.linkedin.com/in/marco-zanovello-2b1b01197/" rel="noopener noreferrer" target="_blank">
+<a class="contact-link" href="https://www.linkedin.com/in/marco-zanovello-2b1b01197/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="brand-icon" focusable="false" viewbox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05a3.75 3.75 0 0 1 3.37-1.85c3.6 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg>
 <div class="contact-link-text">
 <span class="contact-link-label theme-teal">LinkedIn</span>
 <span class="contact-link-value">linkedin.com/in/marco-zanovello-2b1b01197</span>
 </div>
 </a>
-<a class="contact-link" data-cv-link="true" href="Zanovello_Marco_CV.pdf" rel="noopener noreferrer" target="_blank">
+<a class="contact-link" data-cv-link="true" href="Zanovello_Marco_CV.pdf" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="brand-icon" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></g></svg>
 <div class="contact-link-text">
 <span class="contact-link-label theme-amber">Curriculum Vitae</span>
-<span class="contact-link-value"><span data-i18n="86">Download PDF Resume</span></span>
+<span class="contact-link-value"><span data-i18n="contact.cv">Download PDF Resume</span></span>
 </div>
 </a>
 </div>
 </div>
 </div>
-<footer><span data-i18n="87">
-  © 2026 Marco Zanovello · MSc in ICT Engineering, University of Padova
-</span></footer>
-<script>const sections = [...document.querySelectorAll('.page')];
-const navLinks = [...document.querySelectorAll('.nav-links a')];
-function updateNav(){ const offset = document.querySelector('nav').offsetHeight + 100; let current = sections[0].id; for(const section of sections){ if(section.getBoundingClientRect().top <= offset) current = section.id; } if(window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5) current = sections[sections.length-1].id; navLinks.forEach(a=>{const active=a.hash==='#'+current; a.classList.toggle('active',active); if(active) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');}); }
-window.addEventListener('scroll',updateNav,{passive:true}); window.addEventListener('resize',updateNav); window.addEventListener('load',updateNav); updateNav();</script>
-<script>
-(function(){
-const pairs=[["Projects","Progetti"],["About","Chi sono"],["Contact","Contatti"],["I'm Marco.","Sono Marco."],["ICT Engineering MSc Student","Studente magistrale ICT"],["I’m a Master’s student at the University of Padova with a strong interest in applied AI, machine learning and data science. My academic projects combine model development, signal processing, computer vision and experimental evaluation to address engineering problems.","Sono uno studente magistrale presso l’Università di Padova, con un forte interesse per l’intelligenza artificiale applicata, il machine learning e la data science. I miei progetti accademici combinano sviluppo di modelli, elaborazione di segnali, computer vision e valutazione sperimentale per affrontare problemi ingegneristici."],["Available for a curricular internship & Master’s thesis","Disponibile per tirocinio curriculare e tesi magistrale"],["All MSc coursework completed","Tutti gli esami magistrali completati"],["See my projects","Scopri i progetti"],["Download CV (EN)","Scarica il CV (IT)"],["ICT Engineering · Life & Health","Ingegneria ICT · Life & Health"],["Padova, Italy","Padova, Italia"],["Programming","Programmazione"],["AI & Machine Learning","AI e Machine Learning"],["Data & Signal Processing","Dati ed elaborazione dei segnali"],["Time-Series Forecasting, EEG Analysis, Statistical Analysis","Previsione di serie temporali, analisi EEG, analisi statistica"],["Databases & Tools","Database e strumenti"],["PostgreSQL, ER Modeling, Git, LaTeX","PostgreSQL, modellazione ER, Git, LaTeX"],["Projects","Progetti"],["Selected academic projects, from model development and experimental evaluation to computer vision and data engineering.","Una selezione di progetti accademici: dallo sviluppo di modelli e dalla valutazione sperimentale alla computer vision e all’ingegneria dei dati."],["Time-Series Analysis","Analisi di serie temporali"],["Academic team project","Progetto accademico di gruppo"],["Electricity Load","Electricity Load"],["Forecasting","Forecasting"],["Designed and evaluated single-scale and multi-scale 1D CNNs inspired by TimesNet for electricity load forecasting. Investigated seasonal imbalance in data splitting, introduced a calendar-year evaluation protocol and assessed robustness across three random seeds.","Progettate e valutate CNN 1D a scala singola e multiscala, ispirate a TimesNet, per la previsione del carico elettrico. Analizzato lo sbilanciamento stagionale nella suddivisione dei dati, introdotto un protocollo di valutazione per anno solare e verificata la robustezza su tre seed casuali."],["lower test MSE vs. baseline","MSE di test inferiore rispetto alla baseline"],["fewer trainable parameters","parametri addestrabili in meno"],["Time-Series","Serie temporali"],["BCI & Deep Learning","BCI e Deep Learning"],["Academic team project","Progetto accademico di gruppo"],["EEG Motor Imagery Classification","EEG Motor Imagery Classification"],["Developed a lightweight multi-scale Inception CNN for three-class EEG motor imagery classification and benchmarked it against EEGNet. Evaluated cross-subject generalization, computational efficiency and learned feature representations on the Kaya dataset across five random seeds.","Sviluppata una CNN Inception multiscala leggera per classificare tre classi di motor imagery da segnali EEG, confrontandola con EEGNet. Valutate la generalizzazione tra soggetti, l’efficienza computazionale e le rappresentazioni apprese sul dataset Kaya, utilizzando cinque seed casuali."],["mean test accuracy","accuratezza media sul test"],["model parameters","parametri del modello"],["Individual academic project","Progetto accademico individuale"],["Puzzle Reconstruction","Puzzle Reconstruction"],["Developed a reference-based jigsaw puzzle reconstruction pipeline using image segmentation, SIFT feature matching, homography and affine transformations. Evaluated the robustness and limitations of classical computer vision techniques on puzzles of varying complexity.","Sviluppata una pipeline di ricostruzione di puzzle a partire da un’immagine di riferimento, utilizzando segmentazione, corrispondenza di feature SIFT, omografie e trasformazioni affini. Valutate robustezza e limitazioni delle tecniche classiche di computer vision su puzzle di diversa complessità."],["Biomedical Signal Processing","Elaborazione di segnali biomedici"],["Academic team project","Progetto accademico di gruppo"],["Neural Connectivity Analysis","Neural Connectivity Analysis"],["Analyzed functional and directed brain connectivity from EEG recordings using Hilbert-based phase extraction, PLV, PLI and Phase Transfer Entropy. Applied graph-theoretical methods to investigate network topology, centrality and thresholding.","Analizzata la connettività cerebrale funzionale e direzionale da registrazioni EEG, mediante estrazione della fase con trasformata di Hilbert, PLV, PLI e Phase Transfer Entropy. Applicati metodi della teoria dei grafi per studiare topologia della rete, centralità e sogliatura."],["Graph Theory","Teoria dei grafi"],["Data Architecture","Architetture dei dati"],["Academic team project","Progetto accademico di gruppo"],["Stadium Ticketing Database","Stadium Ticketing Database"],["Designed and implemented a relational database for football stadium ticketing, covering requirements analysis, conceptual and logical modeling, and PostgreSQL implementation with custom triggers, integrity constraints and analytical SQL queries.","Progettato e implementato un database relazionale per la vendita di biglietti di uno stadio di calcio, dall’analisi dei requisiti alla modellazione concettuale e logica, fino all’implementazione in PostgreSQL con trigger personalizzati, vincoli di integrità e query SQL analitiche."],["ER Design","Progettazione ER"],["About","Chi sono"],["Academic background, technical focus, and personal interests.","Percorso accademico, interessi tecnici e personali."],["Background","Percorso"],["I am a Master’s student in ICT for Internet and Multimedia at the","Sono uno studente magistrale in ICT for Internet and Multimedia presso l’"],["University of Padova","Università di Padova"],["(Life and Health curriculum), with all graduate coursework examinations completed. I am seeking a","(curriculum Life and Health), con tutti gli esami magistrali completati. Cerco un"],["4–6 month curricular internship","tirocinio curriculare di 4–6 mesi"],["in AI, machine learning, computer vision or data science, as part of my Master’s thesis, ideally in an applied research or R&D environment. My Bachelor’s degree in Information Engineering included a thesis on modeling and control of convertiplane flight dynamics.","in AI, machine learning, computer vision o data science, da svolgere nell’ambito della tesi magistrale, preferibilmente in un contesto di ricerca applicata o R&S. Ho conseguito la laurea triennale in Ingegneria dell’Informazione con una tesi sulla modellazione e il controllo della dinamica di volo di un convertiplano."],["What I've been working on","Di cosa mi occupo"],["My interests lie at the intersection of artificial intelligence, engineering and applied mathematics. I enjoy understanding how algorithms work, designing experiments, comparing different approaches and investigating their limitations.","I miei interessi si collocano all’intersezione tra intelligenza artificiale, ingegneria e matematica applicata. Mi piace comprendere il funzionamento degli algoritmi, progettare esperimenti, confrontare approcci diversi e analizzarne i limiti."],["Beyond the screen","Oltre lo schermo"],["When I'm not coding, I enjoy working on hands-on DIY and hardware projects, home improvement, tending my collection of houseplants, strength training, and planning my next trip.","Quando non programmo, mi dedico a progetti pratici di fai-da-te e hardware, lavori di miglioramento della casa, cura delle piante, allenamento di forza e organizzazione di viaggi."],["Education","Formazione"],["MSc ICT for Internet and Multimedia","MSc ICT for Internet and Multimedia"],["Curriculum: Life and Health · University of Padova · 2024 – present","Curriculum: Life and Health · Università di Padova · 2024 – oggi"],["BSc Information Engineering","BSc Information Engineering"],["University of Padova · 2019 – 2024","Università di Padova · 2019 – 2024"],["Key Coursework","Insegnamenti principali"],["ML, Vision & Data","ML, visione e dati"],["Neural Networks & Deep Learning","Neural Networks & Deep Learning"],["ML for Human Data","ML for Human Data"],["Stochastic Processes","Stochastic Processes"],["Healthcare, Rehab & Security","Sanità, riabilitazione e sicurezza"],["Sports Eng. & Rehabilitation Devices","Sports Eng. & Rehabilitation Devices"],["Secure Digital Healthcare","Secure Digital Healthcare"],["Bioelectromagnetism","Bioelectromagnetism"],["Networks, Systems & Management","Reti, sistemi e gestione"],["Foundations of Databases","Foundations of Databases"],["IoT & Smart Cities","IoT & Smart Cities"],["Network Modeling","Network Modeling"],["Optimization Methods","Optimization Methods"],["Project Management","Project Management"],["Languages","Lingue"],["Italian (Native)","Italiano (madrelingua)"],["English (B2)","Inglese (B2)"],["French (B1)","Francese (B1)"],["Contact","Contatti"],["Let's get in touch.","Restiamo in contatto."],["I am currently seeking a 4–6 month curricular internship for my Master’s thesis in AI, machine learning, computer vision or data science. I would be happy to discuss potential thesis projects and R&D opportunities.","Sto cercando un tirocinio curriculare di 4–6 mesi per la tesi magistrale in AI, machine learning, computer vision o data science. Sono disponibile a valutare progetti di tesi e opportunità di ricerca e sviluppo."],["Download PDF Resume","Scarica il curriculum in PDF"],["© 2026 Marco Zanovello · MSc in ICT Engineering, University of Padova","© 2026 Marco Zanovello · Laurea magistrale in Ingegneria ICT, Università di Padova"]];
-const descriptions={en:'MSc ICT Engineering student at the University of Padova. Machine learning, computer vision and data science projects. Seeking a curricular thesis internship.',it:'Studente magistrale in Ingegneria ICT all’Università di Padova. Progetti di machine learning, computer vision e data science. Alla ricerca di un tirocinio curriculare per tesi.'};
-const titles={en:'Marco Zanovello — Applied AI & ICT Engineering',it:'Marco Zanovello — AI applicata e Ingegneria ICT'};
-const cvItAvailable=true;
-const params=new URLSearchParams(location.search);
-let language=params.get('lang');
-// English is the default on every visit without an explicit ?lang= parameter.
-// A selected language is reflected in the URL, so ?lang=it remains shareable.
-if(language!=='it' && language!=='en')language='en';
-function applyLanguage(lang,updateUrl){
- language=lang;document.documentElement.lang=lang;document.title=titles[lang];
- document.querySelector('meta[name="description"]').content=descriptions[lang];
- document.querySelectorAll('[data-i18n]').forEach(el=>{const p=pairs[Number(el.dataset.i18n)];if(p){const old=el.textContent;const leading=(old.match(/^\s*/) || [''])[0];const trailing=(old.match(/\s*$/) || [''])[0];el.textContent=leading+p[lang==='it'?1:0]+trailing}});
- document.querySelectorAll('.project-github-icon').forEach(el=>el.title=lang==='it'?'Visualizza codice sorgente':'View source code');
- document.querySelectorAll('.lang-button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
- document.querySelectorAll('[data-cv-link]').forEach(a=>{a.href=lang==='it' && cvItAvailable?'Zanovello_Marco_CV_Italiano.pdf':'Zanovello_Marco_CV.pdf';a.title=lang==='it'&&!cvItAvailable?'CV attualmente disponibile in inglese':''});
- try{localStorage.setItem('portfolio-language',lang)}catch(e){}
- if(updateUrl){const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u.pathname+u.search+u.hash)}
-}
-document.querySelectorAll('.lang-button').forEach(b=>b.addEventListener('click',()=>applyLanguage(b.dataset.lang,true)));
-applyLanguage(language,false);
-})();
-</script></body>
+<footer><span data-i18n="footer.text">© 2026 Marco Zanovello · ICT Engineering MSc candidate, University of Padova</span></footer>
+</body>
 </html>

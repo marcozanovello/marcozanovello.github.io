@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "projects": "Progetti",
+    "about": "Chi sono",
+    "contact": "Contatti",
+    "home": "Home"
+  },
+  "home": {
+    "greeting": "Sono Marco.",
+    "title": "Laureando magistrale in Ingegneria ICT",
+    "description": "Sto completando la laurea magistrale presso l’Università di Padova, dopo aver conseguito la laurea triennale in Ingegneria dell’Informazione. I miei progetti accademici combinano machine learning, data science, elaborazione di segnali e computer vision, con particolare attenzione alla valutazione sperimentale.",
+    "availability": "Disponibile per opportunità lavorative full-time",
+    "education_status": "Tutti gli esami magistrali completati",
+    "projects_button": "Scopri i progetti",
+    "cv_button": "Scarica il CV (IT)",
+    "profile_role": "Ingegneria ICT · Life & Health",
+    "location": "Padova, Italia"
+  },
+  "skills": {
+    "programming": "Programmazione",
+    "ai": "AI e Machine Learning",
+    "data": "Dati ed elaborazione dei segnali",
+    "data_description": "Previsione di serie temporali, analisi EEG, analisi statistica",
+    "tools": "Database e strumenti",
+    "tools_description": "PostgreSQL, modellazione ER, Git, LaTeX"
+  },
+  "projects": {
+    "subtitle": "Una selezione di progetti accademici: dallo sviluppo di modelli e dalla valutazione sperimentale alla computer vision e all’ingegneria dei dati.",
+    "forecasting": {
+      "category": "Analisi di serie temporali",
+      "title_first": "Electricity Load",
+      "title_second": "Forecasting",
+      "description": "Progettate e valutate CNN 1D a scala singola e multiscala, ispirate a TimesNet, per la previsione del carico elettrico. Analizzato lo sbilanciamento stagionale nella suddivisione dei dati, introdotto un protocollo di valutazione per anno solare e verificata la robustezza su tre seed casuali.",
+      "mse": "MSE di test inferiore rispetto alla baseline",
+      "parameters": "parametri addestrabili in meno",
+      "tag": "Serie temporali"
+    },
+    "team": "Progetto accademico di gruppo",
+    "eeg": {
+      "category": "BCI e Deep Learning",
+      "title": "EEG Motor Imagery Classification",
+      "description": "Sviluppata una CNN Inception multiscala leggera per classificare tre classi di motor imagery da segnali EEG, confrontandola con EEGNet. Valutate la generalizzazione tra soggetti, l’efficienza computazionale e le rappresentazioni apprese sul dataset Kaya, utilizzando cinque seed casuali.",
+      "accuracy": "accuratezza media sul test",
+      "parameters": "parametri del modello"
+    },
+    "individual": "Progetto accademico individuale",
+    "puzzle": {
+      "title": "Puzzle Reconstruction",
+      "description": "Sviluppata una pipeline di ricostruzione di puzzle a partire da un’immagine di riferimento, utilizzando segmentazione, corrispondenza di feature SIFT, omografie e trasformazioni affini. Valutate robustezza e limitazioni delle tecniche classiche di computer vision su puzzle di diversa complessità."
+    },
+    "connectivity": {
+      "category": "Elaborazione di segnali biomedici",
+      "title": "Neural Connectivity Analysis",
+      "description": "Analizzata la connettività cerebrale funzionale e direzionale da registrazioni EEG, mediante estrazione della fase con trasformata di Hilbert, PLV, PLI e Phase Transfer Entropy. Applicati metodi della teoria dei grafi per studiare topologia della rete, centralità e sogliatura.",
+      "tag": "Teoria dei grafi"
+    },
+    "database": {
+      "category": "Architetture dei dati",
+      "title": "Stadium Ticketing Database",
+      "description": "Progettato e implementato un database relazionale per la vendita di biglietti di uno stadio di calcio, dall’analisi dei requisiti alla modellazione concettuale e logica, fino all’implementazione in PostgreSQL con trigger personalizzati, vincoli di integrità e query SQL analitiche.",
+      "tag": "Progettazione ER"
+    },
+    "repository": "Repository",
+    "source": "Visualizza codice sorgente"
+  },
+  "about": {
+    "subtitle": "Percorso accademico, interessi tecnici e personali.",
+    "background_label": "Percorso",
+    "background": "Sto completando la laurea magistrale in ICT for Internet and Multimedia (curriculum Life and Health) presso l’Università di Padova, con tutti gli esami conclusi. Ho conseguito la laurea triennale in Ingegneria dell’Informazione con una tesi sulla modellazione e il controllo della dinamica di volo di un convertiplano. Sono disponibile per posizioni junior full-time durante il completamento della magistrale e valuto anche tirocini curriculari legati alla tesi.",
+    "interests_label": "Di cosa mi occupo",
+    "interests": "I miei interessi si collocano all’intersezione tra intelligenza artificiale, ingegneria e matematica applicata. Mi piace comprendere il funzionamento degli algoritmi, progettare esperimenti, confrontare approcci diversi e analizzarne i limiti.",
+    "personal_label": "Oltre lo schermo",
+    "personal": "Quando non programmo, mi dedico a progetti pratici di fai-da-te e hardware, lavori di miglioramento della casa, cura delle piante, allenamento di forza e organizzazione di viaggi."
+  },
+  "education": {
+    "title": "Formazione",
+    "msc": "MSc ICT for Internet and Multimedia",
+    "msc_details": "Curriculum: Life and Health · Università di Padova · 2024 – oggi",
+    "bsc": "BSc Information Engineering",
+    "bsc_details": "Università di Padova · 2019 – 2024",
+    "coursework": "Insegnamenti principali",
+    "groups": {
+      "ml": "ML, visione e dati",
+      "health": "Sanità, riabilitazione e sicurezza",
+      "systems": "Reti, sistemi e gestione"
+    },
+    "courses": {
+      "deep_learning": "Neural Networks & Deep Learning",
+      "human_data": "ML for Human Data",
+      "stochastic": "Stochastic Processes",
+      "sports": "Sports Eng. & Rehabilitation Devices",
+      "healthcare": "Secure Digital Healthcare",
+      "bio": "Bioelectromagnetism",
+      "databases": "Foundations of Databases",
+      "iot": "IoT & Smart Cities",
+      "networks": "Network Modeling",
+      "optimization": "Optimization Methods",
+      "management": "Project Management"
+    }
+  },
+  "languages": {
+    "title": "Lingue",
+    "italian": "Italiano (madrelingua)",
+    "english": "Inglese (B2)",
+    "french": "Francese (B1)"
+  },
+  "contact": {
+    "subtitle": "Restiamo in contatto.",
+    "description": "Valuto posizioni junior full-time in AI, machine learning, data science, computer vision e data engineering, oltre a tirocini curriculari finalizzati alla tesi. Vivo a Padova e sono disponibile per opportunità in zona, ibride e da remoto.",
+    "cv": "Scarica il curriculum in PDF",
+    "cv_path": "Zanovello_Marco_CV_Italiano.pdf"
+  },
+  "footer": {
+    "text": "© 2026 Marco Zanovello · Laureando magistrale in Ingegneria ICT, Università di Padova"
+  },
+  "seo": {
+    "title": "Marco Zanovello — AI applicata e Ingegneria ICT",
+    "description": "Laureando magistrale in Ingegneria ICT all’Università di Padova. Progetti accademici di machine learning, computer vision e data science. Disponibile per opportunità lavorative full-time.",
+    "og_title": "Marco Zanovello — Portfolio di Ingegneria ICT",
+    "og_description": "AI applicata, Machine Learning, Computer Vision e Data Science."
+  }
+}

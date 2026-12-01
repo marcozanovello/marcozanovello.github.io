@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "home": "Home"
+  },
+  "home": {
+    "greeting": "I'm Marco.",
+    "title": "ICT Engineering MSc Candidate",
+    "description": "I am completing my Master’s degree at the University of Padova, with a Bachelor’s degree in Information Engineering. My academic projects combine machine learning, data science, signal processing and computer vision, with a focus on experimental evaluation.",
+    "availability": "Available for full-time employment",
+    "education_status": "All MSc coursework completed",
+    "projects_button": "See my projects",
+    "cv_button": "Download CV (EN)",
+    "profile_role": "ICT Engineering · Life & Health",
+    "location": "Padova, Italy"
+  },
+  "skills": {
+    "programming": "Programming",
+    "ai": "AI & Machine Learning",
+    "data": "Data & Signal Processing",
+    "data_description": "Time-Series Forecasting, EEG Analysis, Statistical Analysis",
+    "tools": "Databases & Tools",
+    "tools_description": "PostgreSQL, ER Modeling, Git, LaTeX"
+  },
+  "projects": {
+    "subtitle": "Selected academic projects, from model development and experimental evaluation to computer vision and data engineering.",
+    "forecasting": {
+      "category": "Time-Series Analysis",
+      "title_first": "Electricity Load",
+      "title_second": "Forecasting",
+      "description": "Designed and evaluated single-scale and multi-scale 1D CNNs inspired by TimesNet for electricity load forecasting. Investigated seasonal imbalance in data splitting, introduced a calendar-year evaluation protocol and assessed robustness across three random seeds.",
+      "mse": "lower test MSE vs. baseline",
+      "parameters": "fewer trainable parameters",
+      "tag": "Time-Series"
+    },
+    "team": "Academic team project",
+    "eeg": {
+      "category": "BCI & Deep Learning",
+      "title": "EEG Motor Imagery Classification",
+      "description": "Developed a lightweight multi-scale Inception CNN for three-class EEG motor imagery classification and benchmarked it against EEGNet. Evaluated cross-subject generalization, computational efficiency and learned feature representations on the Kaya dataset across five random seeds.",
+      "accuracy": "mean test accuracy",
+      "parameters": "model parameters"
+    },
+    "individual": "Individual academic project",
+    "puzzle": {
+      "title": "Puzzle Reconstruction",
+      "description": "Developed a reference-based jigsaw puzzle reconstruction pipeline using image segmentation, SIFT feature matching, homography and affine transformations. Evaluated the robustness and limitations of classical computer vision techniques on puzzles of varying complexity."
+    },
+    "connectivity": {
+      "category": "Biomedical Signal Processing",
+      "title": "Neural Connectivity Analysis",
+      "description": "Analyzed functional and directed brain connectivity from EEG recordings using Hilbert-based phase extraction, PLV, PLI and Phase Transfer Entropy. Applied graph-theoretical methods to investigate network topology, centrality and thresholding.",
+      "tag": "Graph Theory"
+    },
+    "database": {
+      "category": "Data Architecture",
+      "title": "Stadium Ticketing Database",
+      "description": "Designed and implemented a relational database for football stadium ticketing, covering requirements analysis, conceptual and logical modeling, and PostgreSQL implementation with custom triggers, integrity constraints and analytical SQL queries.",
+      "tag": "ER Design"
+    },
+    "repository": "Repository",
+    "source": "View source code"
+  },
+  "about": {
+    "subtitle": "Academic background, technical focus, and personal interests.",
+    "background_label": "Background",
+    "background": "I am completing my Master’s degree in ICT for Internet and Multimedia (Life and Health curriculum) at the University of Padova, with all examinations completed. I hold a Bachelor’s degree in Information Engineering, with a thesis on modeling and control of convertiplane flight dynamics. I am available for full-time junior roles while completing my Master’s degree, and remain open to curricular internships linked to my thesis.",
+    "interests_label": "What I've been working on",
+    "interests": "My interests lie at the intersection of artificial intelligence, engineering and applied mathematics. I enjoy understanding how algorithms work, designing experiments, comparing different approaches and investigating their limitations.",
+    "personal_label": "Beyond the screen",
+    "personal": "When I'm not coding, I enjoy working on hands-on DIY and hardware projects, home improvement, tending my collection of houseplants, strength training, and planning my next trip."
+  },
+  "education": {
+    "title": "Education",
+    "msc": "MSc ICT for Internet and Multimedia",
+    "msc_details": "Curriculum: Life and Health · University of Padova · 2024 – present",
+    "bsc": "BSc Information Engineering",
+    "bsc_details": "University of Padova · 2019 – 2024",
+    "coursework": "Key Coursework",
+    "groups": {
+      "ml": "ML, Vision & Data",
+      "health": "Healthcare, Rehab & Security",
+      "systems": "Networks, Systems & Management"
+    },
+    "courses": {
+      "deep_learning": "Neural Networks & Deep Learning",
+      "human_data": "ML for Human Data",
+      "stochastic": "Stochastic Processes",
+      "sports": "Sports Eng. & Rehabilitation Devices",
+      "healthcare": "Secure Digital Healthcare",
+      "bio": "Bioelectromagnetism",
+      "databases": "Foundations of Databases",
+      "iot": "IoT & Smart Cities",
+      "networks": "Network Modeling",
+      "optimization": "Optimization Methods",
+      "management": "Project Management"
+    }
+  },
+  "languages": {
+    "title": "Languages",
+    "italian": "Italian (Native)",
+    "english": "English (B2)",
+    "french": "French (B1)"
+  },
+  "contact": {
+    "subtitle": "Let's get in touch.",
+    "description": "I am open to full-time junior roles in AI, machine learning, data science, computer vision and data engineering, as well as curricular thesis internships. Based in Padova, Italy, I am available for local, hybrid and remote opportunities.",
+    "cv": "Download PDF Resume",
+    "cv_path": "Zanovello_Marco_CV.pdf"
+  },
+  "footer": {
+    "text": "© 2026 Marco Zanovello · ICT Engineering MSc candidate, University of Padova"
+  },
+  "seo": {
+    "title": "Marco Zanovello — Applied AI & ICT Engineering",
+    "description": "ICT Engineering MSc candidate at the University of Padova. Academic projects in machine learning, computer vision and data science. Available for full-time employment.",
+    "og_title": "Marco Zanovello — ICT Engineering Portfolio",
+    "og_description": "Applied AI, Machine Learning, Computer Vision and Data Science."
+  }
+}

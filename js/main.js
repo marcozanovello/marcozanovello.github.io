@@ -1,0 +1,4 @@
+const sections = [...document.querySelectorAll('.page')];
+const navLinks = [...document.querySelectorAll('.nav-links a')];
+function updateNav(){ const offset = document.querySelector('nav').offsetHeight + 100; let current = sections[0].id; for(const section of sections){ if(section.getBoundingClientRect().top <= offset) current = section.id; } if(window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 5) current = sections[sections.length-1].id; navLinks.forEach(a=>{const active=a.hash==='#'+current; a.classList.toggle('active',active); if(active) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');}); }
+window.addEventListener('scroll',updateNav,{passive:true}); window.addEventListener('resize',updateNav); window.addEventListener('load',updateNav); updateNav();
